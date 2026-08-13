@@ -381,15 +381,16 @@ wallet file.
 that allow you to tune &kwallet5; to your personal preferences.  The
 default settings for &kwallet5; are sufficient for most users.</para>
 
-<para>Check the box to enable or disable the &kde; wallet subsystem
-entirely.  If this box is unchecked, then &kwallet5; is entirely disabled and
-none of the other options here have any effect, nor will &kwallet5; record
-any information, or offer to fill in forms for you.</para>
+<para>Use the switch <guilabel>Enable the KDE wallet subsystem</guilabel> to
+enable or disable the &kde; wallet subsystem entirely.  If it is switched off,
+then &kwallet5; is entirely disabled and none of the other options here have any
+effect, nor will &kwallet5; record any information, or offer to fill in forms for
+you.</para>
 
 <variablelist>
-<title><guilabel>Close Wallet</guilabel></title>
+<title><guilabel>Close Behavior</guilabel></title>
 <varlistentry>
-<term><guilabel>Close when unused for:</guilabel></term>
+<term><guilabel>Close wallet when unused for:</guilabel></term>
 <listitem>
 <para>Close the current wallet after a period of inactivity. If you check this
 option, set the period in the box, default is 10 minutes. When a wallet is
@@ -397,23 +398,15 @@ closed, the password is needed to access it again.</para>
 </listitem>
 </varlistentry>
 
-<varlistentry>
-<term><guilabel>Close when last application stops using it</guilabel></term>
-<listitem>
-<para>Close the wallet as soon as applications that use it have stopped. Note
-that your wallets will only be closed when all the applications that use it have
-stopped. When a wallet is closed, the password is needed to access it
-again.</para>
-</listitem>
-</varlistentry>
 </variablelist>
 
 <variablelist>
 <title><guilabel>Automatic Wallet Selection</guilabel></title>
 <varlistentry>
-<term><guilabel>Select wallet to use as default:</guilabel></term>
+<term><guilabel>Default Wallet:</guilabel></term>
 <listitem>
-<para>Select which wallet you want to use as default wallet.
+<para>Select which wallet you want to use as default wallet, or create another
+one with <guibutton>New…</guibutton>.
 Please keep in mind that only the wallet named <guilabel>kdewallet</guilabel>
 will be opened automatically at login, if this wallet and your login
 password are identical.
@@ -422,7 +415,7 @@ password are identical.
 </varlistentry>
 
 <varlistentry>
-<term><guilabel>Different wallet for local passwords:</guilabel></term>
+<term><guilabel>Use different default wallet for local passwords</guilabel></term>
 <listitem>
 <para>If checked, choose a different wallet for local passwords.</para>
 </listitem>
@@ -432,14 +425,14 @@ password are identical.
 <variablelist>
 <title><guilabel>Wallet Manager</guilabel></title>
 <varlistentry>
-<term><guilabel>Show manager in system tray</guilabel></term>
+<term><guilabel>Show icon in system tray</guilabel></term>
 <listitem>
 <para>Enable the wallet manager to have its icon in the system tray.</para>
 </listitem>
 </varlistentry>
 
 <varlistentry>
-<term><guilabel>Hide System tray icon when last wallet
+<term><guilabel>Hide system tray icon when last wallet
 closes</guilabel></term>
 <listitem>
 <para>When there is no wallet in use anymore, remove the wallet icon from the
@@ -448,9 +441,17 @@ system tray.</para>
 </varlistentry>
 </variablelist>
 
-<para>Finally, there is a button labeled <guibutton>Launch Wallet
-Manager</guibutton>, which does precisely that.</para>
-<para>This button is only visible if &kwalletmanager5; is not running</para>
+<variablelist>
+<title><guilabel>Secret Service</guilabel></title>
+<varlistentry>
+<term><guilabel>Use KWallet for Secret Service Interface</guilabel></term>
+<listitem>
+<para>The Secret Service interface lets applications store passwords and other
+confidential data. Disable this to allow third-party wallet services such as
+KeePassXC or GNOME Keyring to manage it instead.</para>
+</listitem>
+</varlistentry>
+</variablelist>
 </sect1>
 
 </chapter>
