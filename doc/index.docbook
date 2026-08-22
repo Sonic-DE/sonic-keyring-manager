@@ -251,9 +251,7 @@ the wallet, it can automatically restore any login information stored in the wal
 <title>&kwalletmanager5;</title>
 
 <para>&kwalletmanager5; serves a number of functions.  Firstly it allows you to see if
-any wallets are open, which wallets those are, and which applications are
-using each wallet.  You can disconnect an application's access to a wallet
-from within the &kwalletmanager5;.</para>
+any wallets are open and which wallets those are.</para>
 
 <para>You may also manage the wallets installed on the system, creating and
 deleting wallets and manipulating their contents (changing keys, ...).</para>
@@ -314,10 +312,7 @@ will contain folders named Form Data and Passwords.
 <para>Use <guibutton>Open</guibutton> to display the content of a closed wallet.
 You will be requested to enter the master password.</para>
 
-<sect2>
-<title>Contents tab</title>
-
-<para>The <guilabel>Contents</guilabel> tab has three sections:</para>
+<para>An opened wallet is shown in three sections:</para>
 
 <itemizedlist>
 <listitem><para>A search line to filter the items of the current
@@ -346,7 +341,7 @@ could be created and copied onto a removable flash memory device.  Important
 passwords could be transferred there, so you have them available in other
 locations.</para>
 
-<sect3 id="kwallet-import-export">
+<sect2 id="kwallet-import-export">
 <title>Import and Export</title>
 <para>If you want to transfer your secrets to another device or computer use
 the actions in the <guimenu>File</guimenu> menu. With <guimenuitem>Export as encrypted</guimenuitem>
@@ -357,9 +352,9 @@ you have to provide the master password of the wallet.
 <para>Alternatively a <filename class="extension">.xml</filename> file can be used for transferring
 a wallet. Keep in mind that all secrets are stored as plain text in this file.
 </para>
-</sect3>
+</sect2>
 
-<sect3 id="kwallet-adding-entries">
+<sect2 id="kwallet-adding-entries">
 <title>Adding Entries Manually</title>
 <para>Open the context menu with the &RMB; click on <guilabel>Maps</guilabel> or
 <guilabel>Passwords</guilabel> in the <guilabel>Folder</guilabel> tree view.
@@ -371,7 +366,6 @@ For Maps you have to add a <guilabel>Key</guilabel> and a <guilabel>Value</guila
 Click the <guilabel>Save</guilabel> button to store the new entries in the encrypted
 wallet file.
 </para>
-</sect3>
 </sect2>
 </sect1>
 
