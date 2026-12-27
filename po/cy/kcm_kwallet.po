@@ -15,12 +15,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Methwyd creu'r weithred ddilysu"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Methwyd cadw'r gosodiadau: gwrthodwyd caniatâd"
 
 #: kcm.cpp:70
 #, kde-format
@@ -28,48 +28,49 @@ msgid ""
 "Error while authenticating action:\n"
 "%1"
 msgstr ""
+"Gwall wrth ddilysu'r weithred:\n"
+"%1"
 
 #: ui/main.qml:21
 #, kde-format
 msgid "Enable the KDE wallet subsystem"
-msgstr ""
+msgstr "Galluogi is-system waled KDE"
 
 #: ui/main.qml:63
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Ymddygiad Cau"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close Wallet"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Cau'r Waled"
+msgstr "Cau'r waled pan na fydd wedi'i defnyddio am:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 mun"
+msgstr[1] "%1 mun"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "mun"
 
 #: ui/main.qml:108
 #, kde-format
 msgctxt "@title:group"
 msgid "Automatic Wallet Selection"
-msgstr ""
+msgstr "Dewis Waled yn Awtomatig"
 
 #: ui/main.qml:111
 #, kde-format
 msgid "Default Wallet:"
-msgstr ""
+msgstr "Waled Ragosodedig:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -79,45 +80,44 @@ msgstr "Newydd …"
 #: ui/main.qml:146
 #, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr ""
+msgstr "Defnyddio waled ragosodedig wahanol ar gyfer cyfrineiriau lleol"
 
 #: ui/main.qml:204
-#, fuzzy, kde-format
-#| msgid "Close Wallet"
+#, kde-format
 msgctxt "@title:group"
 msgid "Wallet Manager"
-msgstr "Cau'r Waled"
+msgstr "Rheolydd Waledi"
 
 #: ui/main.qml:209
 #, kde-format
 msgid "Show icon in system tray"
-msgstr ""
+msgstr "Dangos eicon yn yr hambwrdd system"
 
 #: ui/main.qml:222
 #, kde-format
 msgid "Hide system tray icon when last wallet closes"
-msgstr ""
+msgstr "Cuddio eicon yr hambwrdd system pan fydd y waled olaf yn cau"
 
 #: ui/main.qml:236
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr ""
+msgstr "Secret Service"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr ""
+msgstr "Defnyddio KWallet ar gyfer rhyngwyneb Secret Service"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format
 msgid "New Wallet"
-msgstr ""
+msgstr "Waled Newydd"
 
 #: ui/NewWalletDialog.qml:23
 #, kde-format
 msgid "Choose a name for the new wallet:"
-msgstr ""
+msgstr "Dewiswch enw ar gyfer y waled newydd:"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

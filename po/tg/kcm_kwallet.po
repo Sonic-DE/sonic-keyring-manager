@@ -25,12 +25,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Эҷоди амали тасдиқи ҳаққоният ба анҷом нарасид"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Нигоҳ доштани танзимот ба анҷом нарасид: иҷозат дода нашуд"
 
 #: kcm.cpp:70
 #, kde-format
@@ -38,6 +38,8 @@ msgid ""
 "Error while authenticating action:\n"
 "%1"
 msgstr ""
+"Хато ҳангоми тасдиқи ҳаққонияти амал:\n"
+"%1"
 
 #: ui/main.qml:21
 #, kde-format
@@ -48,27 +50,26 @@ msgstr "Зернизоми ҳамёни KDE-ро даргиронед"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Рафтори пӯшидан"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close when unused for:"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Пӯшед, агар дар мӯҳлати муайян истифода нашавад:"
+msgstr "Ҳамёнро пӯшед, агар дар ин муддат истифода нашавад:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 дақ."
+msgstr[1] "%1 дақ."
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "дақ."
 
 #: ui/main.qml:108
 #, kde-format
@@ -77,10 +78,9 @@ msgid "Automatic Wallet Selection"
 msgstr "Интихоби Худкори Ҳамён"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Ҳамёни Нав"
+msgstr "Ҳамёни пешфарз:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -88,10 +88,9 @@ msgid "New…"
 msgstr "Нав…"
 
 #: ui/main.qml:146
-#, fuzzy, kde-format
-#| msgid "Different wallet for local passwords:"
+#, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr "Ҳамёнҳои гуногун барои гузарвожаи маҳаллӣ:"
+msgstr "Барои гузарвожаҳои маҳаллӣ ҳамёни пешфарзи дигарро истифода баред"
 
 #: ui/main.qml:204
 #, kde-format
@@ -113,12 +112,12 @@ msgstr "Тасвири сабади низомиро ҳангоми пӯшида
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr ""
+msgstr "Secret Service"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr ""
+msgstr "Барои интерфейси Secret Service KWallet-ро истифода баред"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

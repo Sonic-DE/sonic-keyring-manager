@@ -20,12 +20,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Không tạo được hành động xác thực"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Không lưu được thiết lập: Truy cập bị từ chối"
 
 #: kcm.cpp:70
 #, kde-format
@@ -45,26 +45,25 @@ msgstr "Bật hệ thống con ví KDE"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Hành vi đóng"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close when unused for:"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Đóng khi không dùng trong:"
+msgstr "Đóng ví khi không dùng trong:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
+msgstr[0] "%1 phút"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "phút"
 
 #: ui/main.qml:108
 #, kde-format
@@ -73,10 +72,9 @@ msgid "Automatic Wallet Selection"
 msgstr "Tự động chọn ví"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Ví mới"
+msgstr "Ví mặc định:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -84,10 +82,9 @@ msgid "New…"
 msgstr "Tạo…"
 
 #: ui/main.qml:146
-#, fuzzy, kde-format
-#| msgid "Different wallet for local passwords:"
+#, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr "Ví khác dành cho mật khẩu cục bộ:"
+msgstr "Dùng ví mặc định khác cho mật khẩu cục bộ"
 
 #: ui/main.qml:204
 #, kde-format
@@ -112,10 +109,9 @@ msgid "Secret Service"
 msgstr "Dịch vụ \"Bí mật\""
 
 #: ui/main.qml:240
-#, fuzzy, kde-format
-#| msgid "Use KWallet for the Secret Service interface"
+#, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr "Dùng KWallet cho giao diện dịch vụ \"Bí mật\""
+msgstr "Dùng KWallet cho giao diện Secret Service"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

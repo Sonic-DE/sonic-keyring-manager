@@ -26,12 +26,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Αποτυχία δημιουργίας ενέργειας πιστοποίησης"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Αποτυχία αποθήκευσης ρυθμίσεων: Η άδεια απορρίφθηκε"
 
 #: kcm.cpp:70
 #, kde-format
@@ -51,27 +51,26 @@ msgstr "Ενεργοποίηση του υποσυστήματος πορτοφ�
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Συμπεριφορά κλεισίματος"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close when unused for:"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Κλείσιμο όταν παραμείνει ανενεργό για:"
+msgstr "Κλείσιμο πορτοφολιού όταν παραμείνει ανενεργό για:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 λεπ."
+msgstr[1] "%1 λεπ."
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "λεπ."
 
 #: ui/main.qml:108
 #, kde-format
@@ -80,10 +79,9 @@ msgid "Automatic Wallet Selection"
 msgstr "Αυτόματη επιλογή πορτοφολιού"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Νέο πορτοφόλι"
+msgstr "Προκαθορισμένο πορτοφόλι:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -91,10 +89,9 @@ msgid "New…"
 msgstr "Νέο…"
 
 #: ui/main.qml:146
-#, fuzzy, kde-format
-#| msgid "Different wallet for local passwords:"
+#, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr "Διαφορετικό πορτοφόλι για τους κωδικούς πρόσβασης:"
+msgstr "Χρήση διαφορετικού προκαθορισμένου πορτοφολιού για τους τοπικούς κωδικούς πρόσβασης"
 
 #: ui/main.qml:204
 #, kde-format
@@ -118,12 +115,12 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr ""
+msgstr "Secret Service"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr ""
+msgstr "Χρήση του KWallet για τη διεπαφή Secret Service"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

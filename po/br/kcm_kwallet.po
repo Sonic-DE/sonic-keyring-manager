@@ -17,12 +17,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "N'haller ket krouiñ ar gwered dilesa"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "N'haller ket enrollañ ar c'hefluniadur: aotre nac'het"
 
 #: kcm.cpp:70
 #, kde-format
@@ -30,6 +30,8 @@ msgid ""
 "Error while authenticating action:\n"
 "%1"
 msgstr ""
+"Fazi e-pad dilesadur ar gwered:\n"
+"%1"
 
 #: ui/main.qml:21
 #, kde-format
@@ -40,39 +42,37 @@ msgstr "Bevaat isreizhiad doug-paperoù KDE"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Emzalc'h serriñ"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close when screensaver starts"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Serriñ pa e loc'h an damanter skramm"
+msgstr "Serriñ an doug-paperoù pa n'eo ket bet implijet e-pad:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 mun"
+msgstr[1] "%1 mun"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "mun"
 
 #: ui/main.qml:108
 #, kde-format
 msgctxt "@title:group"
 msgid "Automatic Wallet Selection"
-msgstr ""
+msgstr "Diuzadenn emgefreek an doug-paperoù"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Doug-paperoù nevez"
+msgstr "Doug-paperoù dre ziouer:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -82,7 +82,7 @@ msgstr "Nevez …"
 #: ui/main.qml:146
 #, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr ""
+msgstr "Implijout un doug-paperoù dre ziouer disheñvel evit ar gerioù-tremen lec'hel"
 
 #: ui/main.qml:204
 #, kde-format
@@ -105,12 +105,12 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr ""
+msgstr "Secret Service"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr ""
+msgstr "Implijout KWallet evit etrefas Secret Service"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

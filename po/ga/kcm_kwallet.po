@@ -20,12 +20,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Níorbh fhéidir an gníomh fíordheimhnithe a chruthú"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Níorbh fhéidir na socruithe a shábháil: Cead diúltaithe"
 
 #: kcm.cpp:70
 #, kde-format
@@ -33,6 +33,8 @@ msgid ""
 "Error while authenticating action:\n"
 "%1"
 msgstr ""
+"Earráid agus an gníomh á fhíordheimhniú:\n"
+"%1"
 
 #: ui/main.qml:21
 #, kde-format
@@ -43,29 +45,29 @@ msgstr "Cumasaigh an fochóras sparáin KDE"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Oibriú Dúnta"
 
 #: ui/main.qml:72
 #, kde-format
 msgid "Close wallet when unused for:"
-msgstr ""
+msgstr "Dún an sparán nuair nach n-úsáidtear é ar feadh:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
+msgstr[0] "%1 nóim"
+msgstr[1] "%1 nóim"
+msgstr[2] "%1 nóim"
+msgstr[3] "%1 nóim"
+msgstr[4] "%1 nóim"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "nóim"
 
 #: ui/main.qml:108
 #, kde-format
@@ -74,10 +76,9 @@ msgid "Automatic Wallet Selection"
 msgstr "Roghnú Uathoibríoch Sparán"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Sparán Nua"
+msgstr "Sparán Réamhshocraithe:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -87,7 +88,7 @@ msgstr "Nua…"
 #: ui/main.qml:146
 #, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr ""
+msgstr "Úsáid sparán réamhshocraithe eile le haghaidh focail fhaire logánta"
 
 #: ui/main.qml:204
 #, kde-format
@@ -110,12 +111,12 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr ""
+msgstr "Secret Service"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr ""
+msgstr "Úsáid KWallet le haghaidh comhéadan Secret Service"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

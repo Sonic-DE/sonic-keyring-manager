@@ -20,12 +20,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Kimlik doğrulaması əməli yaradıla bilmədi"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Ayarları saxlamaq alınmadı: İcazə verilmədi"
 
 #: kcm.cpp:70
 #, kde-format
@@ -45,27 +45,26 @@ msgstr "KDE Cüzdanı alt sistemini aktiv etmək"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr ""
+msgstr "Bağlanma davranışı"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Close when unused for:"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Bu müddətdə istifadə olunmadıqda bağlamaq:"
+msgstr "Cüzdanı bu müddətdə istifadə olunmadıqda bağlamaq:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 dəq"
+msgstr[1] "%1 dəq"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "dəq"
 
 #: ui/main.qml:108
 #, kde-format
@@ -74,10 +73,9 @@ msgid "Automatic Wallet Selection"
 msgstr "Avtomatik Cüzdan seçimi"
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "Default Wallet:"
-msgstr "Yeni cüzdan"
+msgstr "Əsas cüzdan:"
 
 #: ui/main.qml:133 ui/main.qml:192
 #, kde-format
@@ -85,10 +83,9 @@ msgid "New…"
 msgstr "Yeni…"
 
 #: ui/main.qml:146
-#, fuzzy, kde-format
-#| msgid "Different wallet for local passwords:"
+#, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr "Yerli şifrələr üçün başqa cüzdan:"
+msgstr "Yerli şifrələr üçün başqa əsas cüzdan istifadə etmək"
 
 #: ui/main.qml:204
 #, kde-format
@@ -113,10 +110,9 @@ msgid "Secret Service"
 msgstr "Məxfilik xidmət"
 
 #: ui/main.qml:240
-#, fuzzy, kde-format
-#| msgid "Use KWallet for the Secret Service interface"
+#, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr "Məxfilik xidmət interfeysi üçün KWallet istifadə edin"
+msgstr "Secret Service interfeysi üçün KWallet istifadə etmək"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

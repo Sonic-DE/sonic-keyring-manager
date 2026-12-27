@@ -22,12 +22,12 @@ msgstr ""
 #: kcm.cpp:59
 #, kde-format
 msgid "Failed to create auth action"
-msgstr ""
+msgstr "Malsukcesis krei aŭtentikigan agon"
 
 #: kcm.cpp:68
 #, kde-format
 msgid "Failed to save settings: Permission denied"
-msgstr ""
+msgstr "Malsukcesis konservi agordojn: Permeso neita"
 
 #: kcm.cpp:70
 #, kde-format
@@ -50,24 +50,23 @@ msgid "Close Behavior"
 msgstr "Ferma Kunduto"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "When unused for:"
+#, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Kiam neuzita dum:"
+msgstr "Fermi monujon kiam neuzita dum:"
 
 #: ui/main.qml:88
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "%1 min"
 msgid_plural "%1 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 min"
+msgstr[1] "%1 min"
 
 #: ui/main.qml:91
 #, kde-format
 msgctxt "short for minute(s)"
 msgid "min"
-msgstr ""
+msgstr "min"
 
 #: ui/main.qml:108
 #, kde-format
